@@ -1,2 +1,59 @@
-# astriv
-ASTRIV is an educational management and workflow ecosystem designed to modernize campus administration, fee tracking, and student operations through centralized web architecture. We are integrating LLM-assisted pipelines to automate administrative record generation, student analytics, and curriculum planning for educators.
+# ASTRIV
+
+**Academy of Science, Technology & Research for Innovative Vision**
+
+ASTRIV is an education and technology ecosystem based in Islamabad, Pakistan. It exists to remove the gap between students and companies, and to build the bridge between everything that should already be connected: students and schools, schools and technology, talent and opportunity, learning and earning.
+
+It is not a single application, and it is not a school with a software subscription attached. ASTRIV connects the whole journey, from a child's first classroom to a student's career decision, from a school's daily operations to a company's search for people who can do real work.
+
+**Live overview:** https://solohackerzorg.github.io/astriv/
+
+**Repository:** https://github.com/solohackerzorg/astriv
+
+## What this repository contains
+
+This repository holds the public ecosystem overview site, a single self-contained `index.html` that presents the ASTRIV pillars, system architecture direction and roadmap. The wider ASTRIV work, including the school, institutional software and agency practice, is developed across separate projects and repositories. Open source pieces are published as they become ready to study, adapt and build on.
+
+## The ecosystem
+
+**ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project based learning, STEAM, coding, character and leadership.
+
+**Gradentia AI** follows the student when the questions become harder. It is being built to help students, parents and schools understand strengths, explore suitable careers and turn confusion into a practical learning roadmap based on evidence rather than pressure.
+
+**Vision Forge** supports the learning itself through adaptive pathways, skill trees and parent visibility, because students do not all learn at the same speed, in the same order, or for the same reason.
+
+**Institutional software** serves the schools working behind the scenes, supporting offline first school management, double entry fee ledgers, automated date sheets and print ready academic documents, so a school's records, fees and examinations are not trapped in fragile manual systems or held hostage by an unreliable internet connection.
+
+**Knowledge Nexus** is the digital media and automation division. **NextEdge** is the publishing arm for technology, education and ideas. Community and careers work supports training, internships, community learning and certificate verification, connecting people to the next step instead of leaving them with a certificate and no direction.
+
+ASTRIV also operates as an agency across artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration. The agency keeps ASTRIV close to the market it is preparing students for. We do not study the gap from a distance. We work on both sides of it.
+
+## Related open source
+
+- [CertVerify](https://github.com/solohackerzorg/certverify): certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification. Live demo at https://solohackerzorg.github.io/certverify/
+
+## Run the overview site locally
+
+No build step and no dependencies. Serve the folder with any static file server:
+
+```bash
+git clone https://github.com/solohackerzorg/astriv.git
+cd astriv
+python3 -m http.server 8000
+```
+
+Then open `http://localhost:8000` in your browser.
+
+## Status
+
+ASTRIV is a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
+
+## Contributing
+
+Issues and pull requests that improve accuracy, accessibility, performance or clarity of the overview site are welcome. Please keep claims honest and verifiable, and describe the change and how you tested it.
+
+## Founder
+
+ASTRIV was founded by Muhammad Naseer, Founder and Chairperson, working across artificial intelligence, cybersecurity and education technology from Islamabad, Pakistan.
+
+**Bridging Minds, Building Futures.**
