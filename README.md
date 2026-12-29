@@ -1,4 +1,4 @@
-# ASTRIV
+# ASTRIV: Education and Technology Ecosystem and Agency in Islamabad, Pakistan
 
 **Academy of Science, Technology & Research for Innovative Vision**
 
@@ -31,6 +31,7 @@ ASTRIV also operates as an agency across artificial intelligence and machine lea
 ## Related open source
 
 - [CertVerify](https://github.com/solohackerzorg/certverify): certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification. Live demo at https://solohackerzorg.github.io/certverify/
+- [ScamCheck Pakistan](https://github.com/solohackerzorg/scamcheck-pakistan): free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English.
 
 ## Run the overview site locally
 
@@ -43,6 +44,25 @@ python3 -m http.server 8000
 ```
 
 Then open `http://localhost:8000` in your browser.
+
+
+## Frequently asked questions
+
+### What is ASTRIV?
+
+ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is an education and technology ecosystem and agency based in Islamabad, Pakistan. It bridges students and companies, connecting the whole journey from a child's first classroom to a student's career decision.
+
+### What does the ASTRIV ecosystem include?
+
+ASTRIV School System for the foundation years, Gradentia AI for student guidance and career roadmaps, Vision Forge for adaptive learning pathways, institutional software for schools, Knowledge Nexus and NextEdge for media and publishing, and community and careers work including training, internships and certificate verification.
+
+### What services does the ASTRIV agency offer?
+
+Artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration.
+
+### Who founded ASTRIV and where is it based?
+
+ASTRIV was founded by Muhammad Naseer, Founder and Chairperson, and is based in Islamabad, Pakistan. The official website is [astriv.co](https://astriv.co/).
 
 ## Status
 
