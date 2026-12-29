@@ -1,1057 +1,215 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ASTRIV Ecosystem | Open-Source Autonomous Core & Institutional Intelligence</title>
-  <meta name="description" content="Open-core institutional OS, AI cognitive guidance engines, and offline-resilient campus management systems." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Orbitron:wght@600;700;800;900&display=swap" rel="stylesheet">
-  
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Lucide Icons -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            mono: ['Orbitron', 'sans-serif'],
-            code: ['JetBrains Mono', 'monospace'],
-          },
-          colors: {
-            brand: {
-              void: '#020617',
-              navy: '#090d1f',
-              surface: '#0f172a',
-              card: '#131e36',
-              border: '#1e293b',
-              cyan: '#38bdf8',
-              blue: '#2563eb',
-              indigo: '#6366f1',
-              emerald: '#10b981',
-              gold: '#fbbf24',
-              purple: '#a855f7'
-            }
-          },
-          boxShadow: {
-            'glow-cyan': '0 0 25px -5px rgba(56, 189, 248, 0.25)',
-            'glow-blue': '0 0 35px -8px rgba(37, 99, 235, 0.3)',
-            'glow-emerald': '0 0 25px -5px rgba(16, 185, 129, 0.25)',
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    /* Custom scrollbar and glass utilities */
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #020617;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: #1e293b;
-      border-radius: 4px;
-    }
-    ::-webkit-scrollbar-thumb:hover {
-      background: #38bdf8;
-    }
-    .glass-panel {
-      background: rgba(15, 23, 42, 0.72);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border: 1px solid rgba(51, 65, 85, 0.6);
-    }
-    .glass-card {
-      background: rgba(19, 30, 54, 0.65);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(56, 189, 248, 0.12);
-    }
-    .code-glow {
-      box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASTRIV | Academy of Science, Technology &amp; Research for Innovative Vision</title>
+<meta name="description" content="ASTRIV is an education and technology ecosystem and agency based in Islamabad, Pakistan, bridging students and companies from first classroom to career.">
+<meta name="theme-color" content="#07182b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ASTRIV | Bridging Minds, Building Futures">
+<meta property="og:description" content="An education and technology ecosystem and agency bridging students and companies: school, guidance, institutional software, publishing, community and agency practice.">
+<meta property="og:url" content="https://solohackerzorg.github.io/astriv/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307182b'/%3E%3Cpath d='M32 12 L50 52 H41 L32 30 L23 52 H14 Z' fill='%2314b8a6'/%3E%3C/svg%3E">
+<style>
+:root{--bg:#07182b;--panel:#0b2239;--panel2:#0e2a47;--text:#eef6fb;--muted:#a9c2d4;--teal:#14b8a6;--line:#1d3d5c;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(1100px 520px at 85% -10%,#0f3a5c 0,var(--bg) 55%);color:var(--text);line-height:1.65}
+a{color:var(--teal)}a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;background:rgba(7,24,43,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+.nav{display:flex;align-items:center;gap:18px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em;color:var(--text);text-decoration:none}
+.mark{width:40px;height:40px;border-radius:10px;background:var(--panel2);display:grid;place-items:center;color:var(--teal);font-size:22px;font-weight:900}
+.nav nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
+.nav nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav nav a:hover{color:var(--text)}
+.hero{padding:84px 0 56px}
+.eyebrow{color:var(--teal);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1.12;margin:.35em 0}
+.lede{font-size:1.16rem;color:var(--muted);max-width:760px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--teal)}
+.btn.primary{background:var(--teal);color:#04241f}
+.btn.ghost{color:var(--text);border-color:var(--line)}
+section{padding:44px 0}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px}
+.sub{color:var(--muted);max-width:760px}
+.filter{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.filter button{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+.filter button[aria-pressed="true"]{background:var(--teal);color:#04241f;border-color:var(--teal)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+.card h3{margin:.1em 0 .45em;font-size:1.2rem}
+.card p{color:var(--muted);margin:.4em 0}
+.tag{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.card a{font-weight:700;text-decoration:none}
+.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.step b{color:var(--teal)}
+.step p{color:var(--muted);margin:.35em 0 0}
+.note{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:18px 22px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:34px 0 44px;color:var(--muted)}
+footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">A</span>ASTRIV</a>
+    <nav aria-label="Sections">
+      <a href="#ecosystem">Ecosystem</a>
+      <a href="#journey">The journey</a>
+      <a href="#agency">Agency</a>
+      <a href="#open-source">Open source</a>
+      <a href="https://astriv.co/">astriv.co</a>
+    </nav>
+  </div>
+</header>
 
-<body class="bg-brand-void text-slate-200 antialiased selection:bg-brand-cyan selection:text-brand-void min-h-screen relative overflow-x-hidden font-sans">
-
-  <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
-    <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[1100px] h-[550px] bg-gradient-to-tr from-brand-blue/20 via-brand-cyan/15 to-brand-indigo/15 blur-[160px] rounded-full"></div>
-    <div class="absolute top-1/3 -right-32 w-[650px] h-[450px] bg-brand-emerald/10 blur-[150px] rounded-full"></div>
-    <div class="absolute top-2/3 -left-32 w-[600px] h-[400px] bg-brand-purple/10 blur-[140px] rounded-full"></div>
-    <div class="absolute bottom-10 right-1/4 w-[700px] h-[350px] bg-sky-500/10 blur-[130px] rounded-full"></div>
+<main id="top" class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Academy of Science, Technology &amp; Research for Innovative Vision</p>
+    <h1>Bridging Minds,<br>Building Futures.</h1>
+    <p class="lede">ASTRIV is an education and technology ecosystem and agency based in Islamabad, Pakistan.
+    It exists to remove the gap between students and companies, and to connect everything that should
+    already be connected: students and schools, schools and technology, talent and opportunity,
+    learning and earning.</p>
+    <p class="lede">It is not a single application, and it is not a school with a software subscription
+    attached. ASTRIV connects the whole journey, from a child's first classroom to a student's career
+    decision, from a school's daily operations to a company's search for people who can do real work.</p>
+    <div class="actions">
+      <a class="btn primary" href="https://astriv.co/">Visit astriv.co</a>
+      <a class="btn ghost" href="https://github.com/solohackerzorg/astriv">This repository on GitHub</a>
+    </div>
   </div>
 
-  <nav class="sticky top-0 z-50 glass-panel border-b border-slate-800/80 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- Logo & Brand Badge -->
-      <div class="flex items-center gap-3">
-        <a href="#hero" class="flex items-center gap-2 group">
-          <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-cyan via-brand-blue to-brand-indigo flex items-center justify-center text-white shadow-glow-cyan">
-            <i data-lucide="cpu" class="w-5 h-5 text-brand-void group-hover:rotate-12 transition-transform duration-300"></i>
-          </div>
-          <div>
-            <span class="font-mono text-xl sm:text-2xl font-black tracking-widest bg-gradient-to-r from-white via-slate-100 to-brand-cyan bg-clip-text text-transparent block leading-tight">
-              ASTRIV
-            </span>
-            <span class="text-[9px] font-code uppercase tracking-wider text-slate-400 block -mt-1">
-              OS · CLOUD · AI CORE
-            </span>
-          </div>
-        </a>
-        <div class="hidden md:flex items-center gap-1.5 px-2.5 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-[11px] font-code">
-          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
-          Ecosystem Live
-        </div>
-      </div>
-
-      <!-- Desktop Navigation Menu -->
-      <div class="hidden lg:flex items-center gap-7 text-xs font-medium text-slate-300">
-        <a href="#nodes" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="layers" class="w-3.5 h-3.5 text-slate-500"></i> Ecosystem Nodes
-        </a>
-        <a href="#architecture" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="git-branch" class="w-3.5 h-3.5 text-slate-500"></i> Architecture
-        </a>
-        <a href="#sandbox" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="terminal" class="w-3.5 h-3.5 text-slate-500"></i> API & Terminal
-        </a>
-        <a href="#tech-stack" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="blocks" class="w-3.5 h-3.5 text-slate-500"></i> Tech Stack
-        </a>
-        <a href="#roadmap" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="milestone" class="w-3.5 h-3.5 text-slate-500"></i> Roadmap
-        </a>
-        <a href="#mission" class="hover:text-brand-cyan transition-colors flex items-center gap-1">
-          <i data-lucide="compass" class="w-3.5 h-3.5 text-slate-500"></i> Mission
-        </a>
-      </div>
-
-      <!-- Action Buttons -->
-      <div class="hidden sm:flex items-center gap-3">
-        <a href="https://github.com/solohackerzorg/astriv" target="_blank" rel="noopener noreferrer" 
-           class="flex items-center gap-2 text-xs font-code font-medium text-slate-300 hover:text-white px-3.5 py-2 rounded-lg border border-slate-700/80 hover:border-slate-500 bg-slate-900/60 transition shadow-sm">
-          <i data-lucide="github" class="w-4 h-4"></i>
-          <span>solohackerzorg/astriv</span>
-        </a>
-        <a href="https://astriv.co" target="_blank" rel="noopener noreferrer"
-           class="text-xs font-semibold px-4 py-2 rounded-lg bg-gradient-to-r from-brand-cyan to-brand-blue hover:from-sky-300 hover:to-blue-600 text-slate-950 hover:text-white transition shadow-glow-cyan flex items-center gap-1.5">
-          <span>Enter Cloud Hub</span>
-          <i data-lucide="arrow-up-right" class="w-3.5 h-3.5"></i>
-        </a>
-      </div>
-
-      <!-- Mobile Hamburger Button -->
-      <div class="flex lg:hidden">
-        <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2 rounded-lg border border-slate-700 bg-slate-900 text-slate-300 hover:text-white" aria-label="Toggle Navigation Menu">
-          <i data-lucide="menu" id="menu-icon" class="w-6 h-6"></i>
-        </button>
-      </div>
-
+  <section id="ecosystem" aria-labelledby="ecosystem-h">
+    <h2 id="ecosystem-h">The ecosystem</h2>
+    <p class="sub">Each arm works on one part of the bridge. Together they carry a student from early
+    learning to real work, and help the institutions around that student run honestly and well.</p>
+    <div class="filter" role="group" aria-label="Filter ecosystem arms">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" data-filter="learn" aria-pressed="false">Learn</button>
+      <button type="button" data-filter="build" aria-pressed="false">Build</button>
+      <button type="button" data-filter="connect" aria-pressed="false">Connect</button>
     </div>
-
-    <!-- Mobile Drawer Menu -->
-    <div id="mobile-menu" class="hidden lg:hidden border-t border-slate-800 bg-brand-surface/95 backdrop-blur-xl px-6 py-6 space-y-4">
-      <div class="grid grid-cols-2 gap-3 text-sm font-medium">
-        <a href="#nodes" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="layers" class="w-4 h-4 text-brand-cyan"></i> Nodes
-        </a>
-        <a href="#architecture" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="git-branch" class="w-4 h-4 text-brand-cyan"></i> Architecture
-        </a>
-        <a href="#sandbox" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="terminal" class="w-4 h-4 text-brand-cyan"></i> Terminal
-        </a>
-        <a href="#tech-stack" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="blocks" class="w-4 h-4 text-brand-cyan"></i> Tech Stack
-        </a>
-        <a href="#roadmap" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="milestone" class="w-4 h-4 text-brand-cyan"></i> Roadmap
-        </a>
-        <a href="#mission" onclick="toggleMobileMenu()" class="p-3 rounded-lg bg-slate-900/60 border border-slate-800 hover:text-brand-cyan flex items-center gap-2">
-          <i data-lucide="compass" class="w-4 h-4 text-brand-cyan"></i> Mission
-        </a>
-      </div>
-      <div class="pt-2 flex flex-col gap-2.5">
-        <a href="https://github.com/solohackerzorg/astriv" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-lg border border-slate-700 bg-slate-900 text-center font-code text-xs text-slate-200 flex items-center justify-center gap-2">
-          <i data-lucide="github" class="w-4 h-4"></i> GitHub: solohackerzorg/astriv
-        </a>
-        <a href="https://astriv.co" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 rounded-lg bg-gradient-to-r from-brand-cyan to-brand-blue text-slate-950 font-bold text-center text-xs flex items-center justify-center gap-1.5">
-          Launch astriv.co <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
-        </a>
-      </div>
-    </div>
-  </nav>
-
-  <section id="hero" class="relative pt-12 pb-20 sm:pt-20 sm:pb-28">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
-      
-      <!-- Top Pill -->
-      <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full border border-slate-700 bg-slate-900/80 text-xs text-slate-300 shadow-inner">
-        <span class="w-2 h-2 rounded-full bg-brand-cyan animate-pulse"></span>
-        <span class="font-code text-slate-400">STATUS:</span>
-        <span class="font-code text-brand-cyan font-semibold">ALL CLOUD NODES OPERATIONAL</span>
-        <span class="text-slate-600">|</span>
-        <span class="text-slate-400 font-code">OPEN-CORE ARCHITECTURE</span>
-      </div>
-
-      <!-- Hero Headline -->
-      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white leading-[1.1] max-w-5xl mx-auto font-sans">
-        The Open-Source Operating Core for <br class="hidden sm:inline" />
-        <span class="bg-gradient-to-r from-brand-cyan via-sky-300 to-brand-indigo bg-clip-text text-transparent">
-          Autonomous Institutional Systems
-        </span>
-      </h1>
-
-      <!-- Hero Subtitle -->
-      <p class="text-base sm:text-lg lg:text-xl text-slate-400 max-w-3xl mx-auto leading-relaxed font-light">
-        ASTRIV bridges decentralized multi-tenant infrastructure, cognitive LLM counseling pipelines, and offline-first campus management into a unified, high-integrity developer ecosystem.
-      </p>
-
-      <!-- CTA Buttons -->
-      <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
-        <a href="#nodes" class="px-7 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-bold text-sm flex items-center gap-2.5 transition transform hover:-translate-y-0.5 shadow-xl">
-          <i data-lucide="layers" class="w-4 h-4 text-brand-blue"></i>
-          <span>Explore Ecosystem Nodes</span>
-        </a>
-        <a href="https://github.com/solohackerzorg/astriv" target="_blank" rel="noopener noreferrer" 
-           class="px-7 py-3.5 rounded-xl border border-slate-700 hover:border-slate-500 bg-slate-900/80 hover:bg-slate-800 text-slate-200 font-code text-sm flex items-center gap-2.5 transition transform hover:-translate-y-0.5">
-          <i data-lucide="git-fork" class="w-4 h-4 text-brand-cyan"></i>
-          <span>View GitHub Core</span>
-        </a>
-        <a href="#sandbox" class="px-6 py-3.5 rounded-xl border border-slate-800 hover:border-slate-700 bg-brand-void text-slate-400 hover:text-white font-code text-sm flex items-center gap-2 transition">
-          <i data-lucide="terminal" class="w-4 h-4 text-slate-500"></i>
-          <span>Platform Docs & CLI</span>
-        </a>
-      </div>
-
-      <!-- Key Quick Stats Bar -->
-      <div class="pt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-        <div class="p-4 rounded-xl border border-slate-800/80 bg-slate-900/40 text-center">
-          <div class="font-mono text-2xl font-bold text-white">100%</div>
-          <div class="text-[11px] font-code uppercase text-slate-400 mt-0.5">Offline-First Core</div>
-        </div>
-        <div class="p-4 rounded-xl border border-slate-800/80 bg-slate-900/40 text-center">
-          <div class="font-mono text-2xl font-bold text-brand-cyan">3 Active</div>
-          <div class="text-[11px] font-code uppercase text-slate-400 mt-0.5">Production Nodes</div>
-        </div>
-        <div class="p-4 rounded-xl border border-slate-800/80 bg-slate-900/40 text-center">
-          <div class="font-mono text-2xl font-bold text-brand-emerald">MIT</div>
-          <div class="text-[11px] font-code uppercase text-slate-400 mt-0.5">Open Source Standard</div>
-        </div>
-        <div class="p-4 rounded-xl border border-slate-800/80 bg-slate-900/40 text-center">
-          <div class="font-mono text-2xl font-bold text-brand-purple">LLM Native</div>
-          <div class="text-[11px] font-code uppercase text-slate-400 mt-0.5">Tool Calling APIs</div>
-        </div>
-      </div>
-
+    <div class="grid" id="cards">
+      <article class="card" data-group="learn">
+        <p class="tag">Foundation</p>
+        <h3>ASTRIV School System</h3>
+        <p>A Montessori and primary school in Islamabad centred on reading, project based learning,
+        STEAM, coding, character and leadership.</p>
+        <p><a href="https://school.astriv.co/">school.astriv.co</a></p>
+      </article>
+      <article class="card" data-group="learn">
+        <p class="tag">Guidance</p>
+        <h3>Gradentia</h3>
+        <p>Being built to help students, parents and schools understand strengths, explore suitable
+        careers and turn confusion into a practical learning roadmap based on evidence rather than pressure.</p>
+        <p><a href="https://gradentia.astriv.co/">gradentia.astriv.co</a></p>
+      </article>
+      <article class="card" data-group="learn">
+        <p class="tag">Learning</p>
+        <h3>Vision Forge</h3>
+        <p>Supports the learning itself through adaptive pathways, skill trees and parent visibility,
+        because students do not all learn at the same speed, in the same order, or for the same reason.</p>
+      </article>
+      <article class="card" data-group="build">
+        <p class="tag">Institutions</p>
+        <h3>Institutional software</h3>
+        <p>Serves schools working behind the scenes: school management, fee records, date sheets and
+        print ready academic documents, so records, fees and examinations are not trapped in fragile
+        manual systems.</p>
+      </article>
+      <article class="card" data-group="connect">
+        <p class="tag">Media</p>
+        <h3>Knowledge Nexus and NextEdge</h3>
+        <p>Knowledge Nexus is the digital media and automation division. NextEdge is the publishing
+        arm for technology, education and ideas.</p>
+        <p><a href="https://astriv.co/blog">Read NextEdge</a></p>
+      </article>
+      <article class="card" data-group="connect">
+        <p class="tag">Community</p>
+        <h3>Community and careers</h3>
+        <p>Training, internships, community learning and certificate verification, connecting people
+        to the next step instead of leaving them with a certificate and no direction.</p>
+      </article>
     </div>
   </section>
 
-  <section id="nodes" class="py-20 border-t border-slate-800/80 relative">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-      
-      <!-- Section Header -->
-      <div class="max-w-3xl space-y-3">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-brand-cyan/30 bg-brand-cyan/10 text-brand-cyan text-xs font-code font-semibold">
-          LIVE PRODUCTION NETWORK
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Four Pillars of the ASTRIV Ecosystem
-        </h2>
-        <p class="text-sm sm:text-base text-slate-400">
-          Direct endpoints and production-ready applications running on top of the ASTRIV unified backend.
-        </p>
-      </div>
-
-      <!-- Grid of Nodes -->
-      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-
-        <!-- Node 1: ASTRIV Core (astriv.co) -->
-        <div class="glass-card rounded-2xl p-7 sm:p-9 space-y-6 flex flex-col justify-between hover:border-brand-cyan/40 transition-all duration-300">
-          <div class="space-y-5">
-            <div class="flex items-center justify-between">
-              <div class="w-12 h-12 rounded-xl bg-sky-500/10 border border-sky-500/20 flex items-center justify-center text-brand-cyan">
-                <i data-lucide="shield-check" class="w-6 h-6"></i>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] font-code uppercase px-2.5 py-1 rounded-full border border-sky-500/30 bg-sky-500/10 text-sky-400 font-semibold">Node 01 · Root Gateway</span>
-              </div>
-            </div>
-
-            <div>
-              <h3 class="text-2xl font-bold text-white tracking-tight">ASTRIV Central Portal</h3>
-              <a href="https://astriv.co" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-code text-brand-cyan hover:underline mt-1 font-semibold">
-                <span>https://astriv.co</span>
-                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-slate-300 leading-relaxed">
-              The flagship organizational portal and cloud dashboard. Centralizes identity federation, multi-tenant administrative controls, statutory corporate accounting, and master institutional oversight.
-            </p>
-
-            <div class="space-y-2.5 pt-2">
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-cyan shrink-0 mt-0.5"></i>
-                <span>Enterprise Identity Federation & Multi-Tenant Role Governance (RBAC)</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-cyan shrink-0 mt-0.5"></i>
-                <span>Statutory Accounting Models & Schedules 9230/3000 audit verification registers</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-cyan shrink-0 mt-0.5"></i>
-                <span>Cloud console for managing edge nodes, licensing, and database instances</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-code text-slate-500">Stack: Node.js · SQL · Express</span>
-            <a href="https://astriv.co" target="_blank" rel="noopener noreferrer" 
-               class="px-5 py-2.5 rounded-lg bg-sky-500/15 hover:bg-sky-500/25 border border-sky-500/30 text-sky-300 font-semibold text-xs flex items-center gap-2 transition">
-              <span>Launch astriv.co</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Node 2: Gradentia AI (gradentia.astriv.co) -->
-        <div class="glass-card rounded-2xl p-7 sm:p-9 space-y-6 flex flex-col justify-between hover:border-brand-purple/40 transition-all duration-300">
-          <div class="space-y-5">
-            <div class="flex items-center justify-between">
-              <div class="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center text-brand-purple">
-                <i data-lucide="sparkles" class="w-6 h-6"></i>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] font-code uppercase px-2.5 py-1 rounded-full border border-purple-500/30 bg-purple-500/10 text-purple-300 font-semibold">Node 02 · AI Engine</span>
-              </div>
-            </div>
-
-            <div>
-              <h3 class="text-2xl font-bold text-white tracking-tight">Gradentia AI Cognitive Career Engine</h3>
-              <a href="https://gradentia.astriv.co" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-code text-brand-purple hover:underline mt-1 font-semibold">
-                <span>https://gradentia.astriv.co</span>
-                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-slate-300 leading-relaxed">
-              An intelligent career counseling and cognitive roadmap platform powered by LLMs. Evaluates psychometric traits, technical affinities, and industry shifts to build verifiable career trajectories.
-            </p>
-
-            <div class="space-y-2.5 pt-2">
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-purple shrink-0 mt-0.5"></i>
-                <span>Contextual cognitive aptitude and behavioral inquiry processing</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-purple shrink-0 mt-0.5"></i>
-                <span>Automated skill-gap forecasting against university & market demands</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-purple shrink-0 mt-0.5"></i>
-                <span>Autonomous structured learning path generation via LLM Tool-Calling</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-code text-slate-500">Stack: LLM API · Python · React</span>
-            <a href="https://gradentia.astriv.co" target="_blank" rel="noopener noreferrer" 
-               class="px-5 py-2.5 rounded-lg bg-purple-500/15 hover:bg-purple-500/25 border border-purple-500/30 text-purple-300 font-semibold text-xs flex items-center gap-2 transition">
-              <span>Open gradentia.astriv.co</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Node 3: School ERP Suite (school.astriv.co) -->
-        <div class="glass-card rounded-2xl p-7 sm:p-9 space-y-6 flex flex-col justify-between hover:border-brand-emerald/40 transition-all duration-300">
-          <div class="space-y-5">
-            <div class="flex items-center justify-between">
-              <div class="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center text-brand-emerald">
-                <i data-lucide="graduation-cap" class="w-6 h-6"></i>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] font-code uppercase px-2.5 py-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 font-semibold">Node 03 · Offline-First ERP</span>
-              </div>
-            </div>
-
-            <div>
-              <h3 class="text-2xl font-bold text-white tracking-tight">ASTRIV School Management Suite</h3>
-              <a href="https://school.astriv.co" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-xs font-code text-brand-emerald hover:underline mt-1 font-semibold">
-                <span>https://school.astriv.co</span>
-                <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-              </a>
-            </div>
-
-            <p class="text-sm text-slate-300 leading-relaxed">
-              An offline-first institutional management suite. Ensures complete campus continuity during internet blackouts with double-entry fee ledgers, automated date sheets, and print-ready document pipelines.
-            </p>
-
-            <div class="space-y-2.5 pt-2">
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-emerald shrink-0 mt-0.5"></i>
-                <span>Strict double-entry fee ledger accounting & automated billing slips</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-emerald shrink-0 mt-0.5"></i>
-                <span>Print-optimized A4 layout engine for date sheets, registers, and result cards</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-emerald shrink-0 mt-0.5"></i>
-                <span>Bidirectional sync between edge SQLite/IndexedDB and upstream MySQL</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-code text-slate-500">Stack: Offline Sync · MySQL · Node</span>
-            <a href="https://school.astriv.co" target="_blank" rel="noopener noreferrer" 
-               class="px-5 py-2.5 rounded-lg bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-semibold text-xs flex items-center gap-2 transition">
-              <span>Open school.astriv.co</span>
-              <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
-            </a>
-          </div>
-        </div>
-
-        <!-- Node 4: Digital Media & Automation Division -->
-        <div class="glass-card rounded-2xl p-7 sm:p-9 space-y-6 flex flex-col justify-between hover:border-brand-gold/40 transition-all duration-300">
-          <div class="space-y-5">
-            <div class="flex items-center justify-between">
-              <div class="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center text-brand-gold">
-                <i data-lucide="clapperboard" class="w-6 h-6"></i>
-              </div>
-              <div class="flex items-center gap-2">
-                <span class="text-[10px] font-code uppercase px-2.5 py-1 rounded-full border border-amber-500/30 bg-amber-500/10 text-amber-300 font-semibold">Division 04 · Creative Ops</span>
-              </div>
-            </div>
-
-            <div>
-              <h3 class="text-2xl font-bold text-white tracking-tight">Digital Media & Automation Division</h3>
-              <div class="text-xs font-code text-brand-gold mt-1">Knowledge Nexus Academy & Creative Pipeline</div>
-            </div>
-
-            <p class="text-sm text-slate-300 leading-relaxed">
-              The ecosystem’s growth, pedagogical, and visual communications engine. Builds programmatic video script generators, vertical short-form pedagogical pipelines, and dark-navy aesthetic design systems.
-            </p>
-
-            <div class="space-y-2.5 pt-2">
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
-                <span>Algorithmic vertical 9:16 script generation for educational reels and shorts</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
-                <span>Knowledge Nexus Curriculum: modular programming and machine learning lessons</span>
-              </div>
-              <div class="flex items-start gap-2.5 text-xs text-slate-400">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-gold shrink-0 mt-0.5"></i>
-                <span>High-contrast aesthetic asset standards for educational technology adoption</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="pt-6 border-t border-slate-800/80 flex items-center justify-between">
-            <span class="text-xs font-code text-slate-500">Focus: EdTech Outreach · Automation</span>
-            <span class="px-4 py-2 rounded-lg bg-amber-500/10 border border-amber-500/20 text-amber-300 font-code text-xs">
-              Integrated Component
-            </span>
-          </div>
-        </div>
-
-      </div>
-
+  <section id="journey" aria-labelledby="journey-h">
+    <h2 id="journey-h">One journey, connected</h2>
+    <div class="journey">
+      <div class="step"><b>1. First classroom</b><p>Strong reading, curiosity and character from the earliest years.</p></div>
+      <div class="step"><b>2. Guided learning</b><p>Adaptive pathways and parent visibility as subjects get harder.</p></div>
+      <div class="step"><b>3. Career clarity</b><p>Strengths and evidence turn into a practical roadmap, not pressure.</p></div>
+      <div class="step"><b>4. Real work</b><p>Training, internships and verified certificates connect talent to companies.</p></div>
     </div>
   </section>
 
-  <section id="architecture" class="py-20 border-t border-slate-800/80 bg-brand-navy/30">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <div class="text-center max-w-2xl mx-auto space-y-3">
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-slate-700 bg-slate-900 text-xs font-code text-slate-300">
-          ENGINEERING DESIGN SPECIFICATIONS
-        </div>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-white">System Architecture & Capabilities</h2>
-        <p class="text-sm text-slate-400">Explore the technical choices powering fault tolerance, audit integrity, and automated intelligence.</p>
-      </div>
-
-      <!-- Tab Buttons -->
-      <div class="flex justify-center">
-        <div class="inline-flex p-1.5 rounded-xl border border-slate-800 bg-slate-900/90 gap-1 overflow-x-auto max-w-full">
-          <button onclick="switchTab('offline')" id="tab-btn-offline" class="px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition bg-brand-cyan text-brand-void shadow">
-            1. Offline-First Sync Core
-          </button>
-          <button onclick="switchTab('ai')" id="tab-btn-ai" class="px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition text-slate-400 hover:text-white">
-            2. LLM Pipeline & Tool Calling
-          </button>
-          <button onclick="switchTab('audit')" id="tab-btn-audit" class="px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition text-slate-400 hover:text-white">
-            3. RBAC & Statutory Audit
-          </button>
-        </div>
-      </div>
-
-      <!-- Tab Contents -->
-      <div class="glass-card rounded-2xl p-8 sm:p-10 border border-slate-800">
-
-        <!-- Tab 1: Offline Sync -->
-        <div id="tab-content-offline" class="space-y-8">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="space-y-4">
-              <span class="text-xs font-code text-brand-cyan font-bold uppercase tracking-wider">RESILIENT DATA LAYER</span>
-              <h3 class="text-2xl font-bold text-white">Local-First Persistence & Conflict Reconciliation</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Campus networks frequently experience electricity load shedding or unstable broadband. ASTRIV School Suite operates locally via an embedded client database, logging all ledger transactions, student admissions, and exam marks to local persistent stores with monotonic timestamp tracking.
-              </p>
-              <ul class="space-y-2 text-xs text-slate-400">
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-cyan"></i> Zero-latency local reads and writes on low-spec hardware</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-cyan"></i> Automatic reconnect listener triggering batch delta pushes</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-cyan"></i> CRDT-inspired reconciliation to prevent fee ledger overwrites</li>
-              </ul>
-            </div>
-            <div class="p-5 rounded-xl border border-slate-800 bg-brand-void font-code text-xs space-y-2 text-slate-300 overflow-x-auto code-glow">
-              <div class="text-slate-500">// Sync Engine: Delta Conflict Resolver</div>
-              <div><span class="text-purple-400">async function</span> <span class="text-blue-400">reconcileLocalLedger</span>(batch) {</div>
-              <div class="pl-4">const localDeltas = await db.getUnsyncedRecords();</div>
-              <div class="pl-4">const response = await fetch(<span class="text-emerald-400">'https://astriv.co/api/v1/sync'</span>, {</div>
-              <div class="pl-8">method: <span class="text-emerald-400">'POST'</span>,</div>
-              <div class="pl-8">body: JSON.stringify({ deviceId, deltas: localDeltas })</div>
-              <div class="pl-4">});</div>
-              <div class="pl-4">if (response.status === 200) {</div>
-              <div class="pl-8">await db.markAsCommitted(response.commitHash);</div>
-              <div class="pl-8 text-emerald-400">console.log("[ASTRIV] Edge node synced successfully");</div>
-              <div class="pl-4">}</div>
-              <div>}</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tab 2: LLM Pipelines -->
-        <div id="tab-content-ai" class="hidden space-y-8">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="space-y-4">
-              <span class="text-xs font-code text-brand-purple font-bold uppercase tracking-wider">COGNITIVE ENGINE</span>
-              <h3 class="text-2xl font-bold text-white">Automated Tool-Calling & Dynamic Curriculum Generation</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Gradentia AI interfaces with Claude API tool-calling interfaces to transform open-ended student queries and evaluation metrics into actionable, machine-readable JSON roadmaps rather than hallucinated prose.
-              </p>
-              <ul class="space-y-2 text-xs text-slate-400">
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-purple"></i> Constrained schema generation for course milestone modules</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-purple"></i> Psychometric inquiry chains measuring analytical vs. creative affinity</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-purple"></i> Real-time curriculum refinement tailored to local job market needs</li>
-              </ul>
-            </div>
-            <div class="p-5 rounded-xl border border-slate-800 bg-brand-void font-code text-xs space-y-2 text-slate-300 overflow-x-auto code-glow">
-              <div class="text-slate-500">// Gradentia Tool Specification Schema</div>
-              <div>{</div>
-              <div class="pl-4">"name": <span class="text-emerald-400">"generate_academic_roadmap"</span>,</div>
-              <div class="pl-4">"description": <span class="text-emerald-400">"Synthesizes target learning milestones"</span>,</div>
-              <div class="pl-4">"parameters": {</div>
-              <div class="pl-8">"type": "object",</div>
-              <div class="pl-8">"properties": {</div>
-              <div class="pl-12">"target_role": { "type": "string" },</div>
-              <div class="pl-12">"gap_metrics": { "type": "array", "items": { "type": "string" } },</div>
-              <div class="pl-12">"estimated_hours": { "type": "number" }</div>
-              <div class="pl-8">},</div>
-              <div class="pl-8">"required": ["target_role", "gap_metrics"]</div>
-              <div class="pl-4">}</div>
-              <div>}</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Tab 3: RBAC & Audit -->
-        <div id="tab-content-audit" class="hidden space-y-8">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
-            <div class="space-y-4">
-              <span class="text-xs font-code text-brand-emerald font-bold uppercase tracking-wider">COMPLIANCE & GOVERNANCE</span>
-              <h3 class="text-2xl font-bold text-white">Double-Entry Fee Tracking & Statutory Ledgers</h3>
-              <p class="text-sm text-slate-300 leading-relaxed">
-                Institutional corruption and fee discrepancies occur when systems permit arbitrary ledger modifications. ASTRIV enforces immutability: every single fee receipt, tuition concession, and staff payroll transaction is recorded as an immutable double-entry journal.
-              </p>
-              <ul class="space-y-2 text-xs text-slate-400">
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-emerald"></i> Tamper-resistant transaction ledgers with balance verification</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-emerald"></i> Schedule 9230/3000 formatted exports for official institutional filings</li>
-                <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-brand-emerald"></i> Strict role isolation: Principal, Accountant, Teacher, and Student registers</li>
-              </ul>
-            </div>
-            <div class="p-5 rounded-xl border border-slate-800 bg-brand-void font-code text-xs space-y-2 text-slate-300 overflow-x-auto code-glow">
-              <div class="text-slate-500">-- Institutional Ledger Double-Entry Schema</div>
-              <div><span class="text-brand-cyan">CREATE TABLE</span> ledger_journal_entries (</div>
-              <div class="pl-4">entry_id <span class="text-amber-400">VARCHAR(64) PRIMARY KEY</span>,</div>
-              <div class="pl-4">campus_id <span class="text-amber-400">VARCHAR(32) NOT NULL</span>,</div>
-              <div class="pl-4">debit_account <span class="text-amber-400">VARCHAR(64) NOT NULL</span>,</div>
-              <div class="pl-4">credit_account <span class="text-amber-400">VARCHAR(64) NOT NULL</span>,</div>
-              <div class="pl-4">amount_cents <span class="text-amber-400">BIGINT NOT NULL</span>,</div>
-              <div class="pl-4">verified_by_user <span class="text-amber-400">VARCHAR(64) NOT NULL</span>,</div>
-              <div class="pl-4">created_at <span class="text-amber-400">TIMESTAMP DEFAULT CURRENT_TIMESTAMP</span></div>
-              <div>);</div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
+  <section id="agency" aria-labelledby="agency-h">
+    <h2 id="agency-h">The agency keeps us honest</h2>
+    <p class="sub">ASTRIV also operates as an agency across artificial intelligence and machine learning,
+    web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting
+    and strategy, and business registration. The agency keeps ASTRIV close to the market it is
+    preparing students for. We do not study the gap from a distance. We work on both sides of it.</p>
+    <p><a class="btn primary" href="https://astriv.co/">Work with ASTRIV</a></p>
   </section>
 
-  <section id="sandbox" class="py-20 border-t border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 border-b border-slate-800 pb-6">
-        <div>
-          <span class="text-xs font-code text-brand-cyan font-bold tracking-wider">DEVELOPER WORKSPACE</span>
-          <h2 class="text-3xl font-extrabold text-white mt-1">Platform CLI & SDK Integration</h2>
-          <p class="text-sm text-slate-400 mt-1">Clone the source repo or query the ASTRIV micro-services with the Node SDK.</p>
-        </div>
-        <div class="flex gap-2">
-          <button onclick="setCliSnippet('clone')" id="btn-cli-clone" class="px-3.5 py-1.5 rounded-lg border border-slate-700 bg-slate-800 text-xs font-code text-white">
-            git clone & setup
-          </button>
-          <button onclick="setCliSnippet('node')" id="btn-cli-node" class="px-3.5 py-1.5 rounded-lg border border-slate-800 bg-slate-900 text-xs font-code text-slate-400 hover:text-white">
-            SDK Integration
-          </button>
-        </div>
-      </div>
-
-      <!-- Terminal Window -->
-      <div class="rounded-2xl border border-slate-800 bg-slate-950 shadow-2xl overflow-hidden font-code text-xs">
-        
-        <!-- Terminal Header -->
-        <div class="bg-slate-900/90 px-4 py-3 border-b border-slate-800 flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <span class="w-3 h-3 rounded-full bg-rose-500/80 inline-block"></span>
-            <span class="w-3 h-3 rounded-full bg-amber-500/80 inline-block"></span>
-            <span class="w-3 h-3 rounded-full bg-emerald-500/80 inline-block"></span>
-            <span class="text-slate-400 text-[11px] ml-2">bash - astriv-core-v1.4</span>
-          </div>
-          <button onclick="copySnippet()" class="flex items-center gap-1.5 text-slate-400 hover:text-brand-cyan transition text-[11px]">
-            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
-            <span id="copy-label">Copy Snippet</span>
-          </button>
-        </div>
-
-        <!-- Terminal Body -->
-        <div class="p-6 text-slate-300 space-y-2 overflow-x-auto" id="terminal-content">
-          <div class="text-slate-600"># 1. Clone the primary open-source ASTRIV repository</div>
-          <div><span class="text-brand-cyan">$</span> git clone https://github.com/solohackerzorg/astriv.git</div>
-          <div><span class="text-brand-cyan">$</span> cd astriv</div>
-          <div class="text-slate-600 pt-2"># 2. Install dependencies & runtime bindings</div>
-          <div><span class="text-brand-cyan">$</span> npm install</div>
-          <div class="text-slate-600 pt-2"># 3. Configure local environment variables</div>
-          <div><span class="text-brand-cyan">$</span> cp .env.example .env</div>
-          <div class="text-slate-600 pt-2"># 4. Migrate database schemas and launch local orchestration server</div>
-          <div><span class="text-brand-cyan">$</span> npm run db:migrate</div>
-          <div><span class="text-brand-cyan">$</span> npm run dev</div>
-          <div class="text-emerald-400 pt-2">✓ ASTRIV Core active at http://localhost:3000</div>
-          <div class="text-emerald-400">✓ SQLite edge sync worker initialized</div>
-        </div>
-
-      </div>
-
+  <section id="open-source" aria-labelledby="os-h">
+    <h2 id="os-h">Open source, honestly labelled</h2>
+    <p class="sub">This repository holds the public ecosystem overview site: a single self-contained
+    page with no build step and no dependencies. The wider ASTRIV work is developed across separate
+    projects and repositories, and open source pieces are published as they become ready to study,
+    adapt and build on.</p>
+    <div class="grid">
+      <article class="card">
+        <p class="tag">Certificates</p>
+        <h3>CertVerify</h3>
+        <p>Certificate issuing and verification with signed tokens and QR codes, following the same
+        signed token approach used in ASTRIV certificate verification.</p>
+        <p><a href="https://github.com/solohackerzorg/certverify">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/certverify/">Live demo</a></p>
+      </article>
+      <article class="card">
+        <p class="tag">This page</p>
+        <h3>Run it locally</h3>
+        <p>Clone the repository and serve the folder with any static file server, for example
+        <code>python3 -m http.server 8000</code>, then open <code>http://localhost:8000</code>.</p>
+        <p><a href="https://github.com/solohackerzorg/astriv">github.com/solohackerzorg/astriv</a></p>
+      </article>
     </div>
+    <p class="note" style="margin-top:18px">ASTRIV is a project in continuity and learning. It is not
+    finished, and anyone building honestly in education should be suspicious of the word finished.
+    Students change. Technology changes. Markets change. We keep learning, we keep correcting, and
+    we keep making the bridge stronger.</p>
   </section>
+</main>
 
-  <section id="tech-stack" class="py-20 border-t border-slate-800/80 bg-brand-surface/40">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <div class="text-center max-w-2xl mx-auto space-y-3">
-        <span class="text-xs font-code text-brand-cyan font-bold tracking-wider uppercase">MODERN & DEPENDABLE</span>
-        <h2 class="text-3xl font-extrabold text-white">Full-Stack Technology Ecosystem</h2>
-        <p class="text-sm text-slate-400">Engineered with robust open-source tools designed for endurance and zero runtime bloat.</p>
-      </div>
+<footer>
+  <div class="wrap">
+    <span><strong>ASTRIV</strong> &middot; Bridging Minds, Building Futures.</span>
+    <span>Founded by Muhammad Naseer, Founder and Chairperson &middot; Islamabad, Pakistan</span>
+    <span><a href="https://astriv.co/">astriv.co</a> &middot; <a href="https://github.com/solohackerzorg">GitHub</a></span>
+  </div>
+</footer>
 
-      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
-        
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-sky-500/10 flex items-center justify-center text-sky-400">
-            <i data-lucide="code" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">React</div>
-          <div class="text-[11px] font-code text-slate-400">Component UI</div>
-        </div>
-
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-emerald-500/10 flex items-center justify-center text-emerald-400">
-            <i data-lucide="server" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">Node.js</div>
-          <div class="text-[11px] font-code text-slate-400">Express API Core</div>
-        </div>
-
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-blue-500/10 flex items-center justify-center text-blue-400">
-            <i data-lucide="database" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">MySQL / SQLite</div>
-          <div class="text-[11px] font-code text-slate-400">Hybrid Sync</div>
-        </div>
-
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-purple-500/10 flex items-center justify-center text-purple-400">
-            <i data-lucide="sparkles" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">Claude API</div>
-          <div class="text-[11px] font-code text-slate-400">LLM Tool Calling</div>
-        </div>
-
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-cyan-500/10 flex items-center justify-center text-cyan-400">
-            <i data-lucide="palette" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">Tailwind CSS</div>
-          <div class="text-[11px] font-code text-slate-400">Design Tokens</div>
-        </div>
-
-        <div class="p-5 rounded-xl border border-slate-800 bg-slate-900/60 text-center space-y-2 hover:border-slate-700 transition">
-          <div class="w-10 h-10 mx-auto rounded-lg bg-amber-500/10 flex items-center justify-center text-amber-400">
-            <i data-lucide="terminal" class="w-5 h-5"></i>
-          </div>
-          <div class="font-bold text-white text-sm">Python / FastAPI</div>
-          <div class="text-[11px] font-code text-slate-400">Cognitive Worker</div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section id="roadmap" class="py-20 border-t border-slate-800/80">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-14">
-      
-      <div class="text-center max-w-2xl mx-auto space-y-3">
-        <span class="text-xs font-code text-brand-emerald font-bold tracking-wider uppercase">STRATEGIC MILESTONES</span>
-        <h2 class="text-3xl font-extrabold text-white">Ecosystem Evolution Roadmap</h2>
-        <p class="text-sm text-slate-400">From offline campus roots to federated institutional machine intelligence.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
-
-        <!-- Q1 -->
-        <div class="p-6 rounded-2xl border border-slate-800 bg-slate-950/80 space-y-4 relative">
-          <div class="flex items-center justify-between">
-            <span class="font-code text-xs text-brand-cyan font-bold">Q1 2026</span>
-            <span class="text-[10px] uppercase font-code px-2 py-0.5 rounded bg-emerald-500/10 border border-emerald-500/30 text-emerald-400">Completed</span>
-          </div>
-          <h3 class="text-lg font-bold text-white">Core Consolidation</h3>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Deployment of root portals (astriv.co, gradentia.astriv.co, school.astriv.co). Initial release of offline sync and double-entry fee ledger schema.
-          </p>
-        </div>
-
-        <!-- Q2 -->
-        <div class="p-6 rounded-2xl border border-brand-cyan/40 bg-slate-900/60 space-y-4 relative shadow-glow-cyan">
-          <div class="flex items-center justify-between">
-            <span class="font-code text-xs text-brand-cyan font-bold">Q2 2026</span>
-            <span class="text-[10px] uppercase font-code px-2 py-0.5 rounded bg-brand-cyan/20 border border-brand-cyan text-brand-cyan font-bold">Current</span>
-          </div>
-          <h3 class="text-lg font-bold text-white">Autonomous LLM Tooling</h3>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Integrating Anthropic Claude API for Gradentia automated curriculum roadmap generation. Implementation of open-source repository tooling and CLI.
-          </p>
-        </div>
-
-        <!-- Q3 -->
-        <div class="p-6 rounded-2xl border border-slate-800 bg-slate-950/80 space-y-4 relative">
-          <div class="flex items-center justify-between">
-            <span class="font-code text-xs text-slate-500 font-bold">Q3 2026</span>
-            <span class="text-[10px] uppercase font-code px-2 py-0.5 rounded bg-slate-800 text-slate-400">Upcoming</span>
-          </div>
-          <h3 class="text-lg font-bold text-white">Multi-Campus Federation</h3>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Inter-campus student transcript transfer protocols, automated date sheet collision matrix generation, and unified administrative mobile apps.
-          </p>
-        </div>
-
-        <!-- Q4 -->
-        <div class="p-6 rounded-2xl border border-slate-800 bg-slate-950/80 space-y-4 relative">
-          <div class="flex items-center justify-between">
-            <span class="font-code text-xs text-slate-500 font-bold">Q4 2026</span>
-            <span class="text-[10px] uppercase font-code px-2 py-0.5 rounded bg-slate-800 text-slate-400">Planned</span>
-          </div>
-          <h3 class="text-lg font-bold text-white">Knowledge Nexus Academy</h3>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Public launch of the automated technical media engine, distributing self-paced programming and AI educational modules to secondary school students.
-          </p>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <section id="mission" class="py-20 border-t border-slate-800/80 bg-gradient-to-b from-brand-void to-brand-navy/60">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      
-      <div class="glass-card rounded-3xl p-8 sm:p-12 border border-slate-800 space-y-8">
-        
-        <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 border-b border-slate-800 pb-6">
-          <div>
-            <div class="inline-flex items-center gap-2 text-xs font-code text-brand-emerald">
-              <i data-lucide="award" class="w-4 h-4"></i>
-              OPEN-CORE STARTUP INITIATIVE
-            </div>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Our Mission & Open Philosophy</h2>
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="px-3 py-1 rounded-md border border-slate-700 bg-slate-800 text-xs font-code text-slate-300">
-              MIT License
-            </span>
-            <span class="px-3 py-1 rounded-md border border-brand-cyan/30 bg-brand-cyan/10 text-xs font-code text-brand-cyan">
-              Bootstrapped
-            </span>
-          </div>
-        </div>
-
-        <div class="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-4 font-light">
-          <p>
-            Educational institutions and local academies frequently find themselves trapped between fragile paper records and exorbitantly priced, complex enterprise software that breaks whenever the internet drops. 
-          </p>
-          <p>
-            <strong>ASTRIV</strong> was created to solve this divide. By coupling modern web technologies with robust local persistence and accessible AI reasoning, we furnish educational administrators and independent educators with reliable tools to manage attendance, fees, assessments, and student career paths.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-slate-800">
-          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800">
-            <div class="font-code text-xs text-brand-cyan font-semibold">Decentralized Freedom</div>
-            <div class="text-xs text-slate-400 mt-1">Deploy locally without continuous recurring lock-ins.</div>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800">
-            <div class="font-code text-xs text-brand-purple font-semibold">AI With Intent</div>
-            <div class="text-xs text-slate-400 mt-1">Leverage LLMs for practical tools and dynamic roadmaps.</div>
-          </div>
-          <div class="p-4 rounded-xl bg-slate-900/50 border border-slate-800">
-            <div class="font-code text-xs text-brand-emerald font-semibold">Transparent Audit</div>
-            <div class="text-xs text-slate-400 mt-1">Immutable ledger structures ensuring zero financial ambiguity.</div>
-          </div>
-        </div>
-
-        <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
-          <div class="text-xs text-slate-400">
-            Official Contact & Application Channel: 
-            <a href="mailto:contact@astriv.co" class="text-brand-cyan hover:underline font-code">contact@astriv.co</a>
-          </div>
-          <div class="flex gap-3">
-            <a href="https://github.com/solohackerzorg/astriv" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-lg border border-slate-700 bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs flex items-center gap-2 transition">
-              <i data-lucide="git-pull-request" class="w-4 h-4"></i> Contribute Code
-            </a>
-            <a href="mailto:contact@astriv.co" class="px-5 py-2.5 rounded-lg bg-brand-cyan hover:bg-sky-300 text-brand-void font-bold text-xs flex items-center gap-2 transition">
-              <i data-lucide="mail" class="w-4 h-4"></i> Contact Core Team
-            </a>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </section>
-
-  <footer class="border-t border-slate-800/80 py-14 bg-brand-void text-xs text-slate-500">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-      
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-        
-        <!-- Col 1: Brand -->
-        <div class="space-y-3">
-          <div class="flex items-center gap-2">
-            <div class="w-6 h-6 rounded bg-brand-cyan flex items-center justify-center text-brand-void font-mono font-bold text-xs">
-              A
-            </div>
-            <span class="font-mono text-base font-extrabold text-white tracking-widest">ASTRIV</span>
-          </div>
-          <p class="text-xs text-slate-400 leading-relaxed">
-            Open-core autonomous institutional operating systems, AI-driven guidance engines, and local-first campus registries.
-          </p>
-          <div class="text-[11px] font-code text-slate-500">
-            © 2026 ASTRIV Ecosystem. All rights reserved.
-          </div>
-        </div>
-
-        <!-- Col 2: Nodes -->
-        <div class="space-y-2.5">
-          <div class="font-code text-slate-300 font-bold uppercase text-[11px]">Production Nodes</div>
-          <ul class="space-y-1.5">
-            <li><a href="https://astriv.co" target="_blank" rel="noopener noreferrer" class="hover:text-brand-cyan transition">astriv.co (Corporate Hub)</a></li>
-            <li><a href="https://gradentia.astriv.co" target="_blank" rel="noopener noreferrer" class="hover:text-brand-purple transition">gradentia.astriv.co (AI Engine)</a></li>
-            <li><a href="https://school.astriv.co" target="_blank" rel="noopener noreferrer" class="hover:text-brand-emerald transition">school.astriv.co (Campus ERP)</a></li>
-            <li><span class="text-slate-600">Knowledge Nexus Media Core</span></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Architecture & Resources -->
-        <div class="space-y-2.5">
-          <div class="font-code text-slate-300 font-bold uppercase text-[11px]">Resources & Stack</div>
-          <ul class="space-y-1.5">
-            <li><a href="https://github.com/solohackerzorg/astriv" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">GitHub Repository</a></li>
-            <li><a href="#sandbox" class="hover:text-white transition">API SDK Reference</a></li>
-            <li><a href="#architecture" class="hover:text-white transition">Offline Sync Architecture</a></li>
-            <li><a href="#roadmap" class="hover:text-white transition">Quarterly Roadmap</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 4: Legal & Communication -->
-        <div class="space-y-2.5">
-          <div class="font-code text-slate-300 font-bold uppercase text-[11px]">Governance</div>
-          <ul class="space-y-1.5">
-            <li><span class="text-slate-400">License: MIT Open Source</span></li>
-            <li><a href="mailto:contact@astriv.co" class="hover:text-brand-cyan transition font-code">contact@astriv.co</a></li>
-            <li><span class="text-slate-400">Primary Domain: astriv.co</span></li>
-            <li><span class="text-emerald-400 font-code flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span> SSL Secured & Verified</span></li>
-          </ul>
-        </div>
-
-      </div>
-
-      <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-slate-500 font-code">
-        <div>Root: https://github.com/solohackerzorg/astriv</div>
-        <div class="flex gap-4">
-          <a href="#hero" class="hover:text-slate-300 transition">Back to Top ↑</a>
-        </div>
-      </div>
-
-    </div>
-  </footer>
-
-  <script>
-    // Initialize Lucide Icons
-    lucide.createIcons();
-
-    // Mobile Menu Drawer Toggle
-    function toggleMobileMenu() {
-      const menu = document.getElementById('mobile-menu');
-      const icon = document.getElementById('menu-icon');
-      if (menu.classList.contains('hidden')) {
-        menu.classList.remove('hidden');
-        icon.setAttribute('data-lucide', 'x');
-      } else {
-        menu.classList.add('hidden');
-        icon.setAttribute('data-lucide', 'menu');
-      }
-      lucide.createIcons();
-    }
-
-    // Architecture Tab Switcher
-    function switchTab(tab) {
-      const offlineTab = document.getElementById('tab-content-offline');
-      const aiTab = document.getElementById('tab-content-ai');
-      const auditTab = document.getElementById('tab-content-audit');
-
-      const btnOffline = document.getElementById('tab-btn-offline');
-      const btnAi = document.getElementById('tab-btn-ai');
-      const btnAudit = document.getElementById('tab-btn-audit');
-
-      // Reset contents
-      offlineTab.classList.add('hidden');
-      aiTab.classList.add('hidden');
-      auditTab.classList.add('hidden');
-
-      // Reset button styles
-      [btnOffline, btnAi, btnAudit].forEach(btn => {
-        btn.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition text-slate-400 hover:text-white";
-      });
-
-      if (tab === 'offline') {
-        offlineTab.classList.remove('hidden');
-        btnOffline.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition bg-brand-cyan text-brand-void shadow";
-      } else if (tab === 'ai') {
-        aiTab.classList.remove('hidden');
-        btnAi.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition bg-brand-purple text-white shadow";
-      } else if (tab === 'audit') {
-        auditTab.classList.remove('hidden');
-        btnAudit.className = "px-4 sm:px-6 py-2.5 rounded-lg text-xs font-semibold font-code transition bg-brand-emerald text-brand-void shadow";
-      }
-    }
-
-    // CLI Terminal Snippet Switcher
-    let activeSnippetType = 'clone';
-    const cloneCode = [
-      '<span class="text-slate-600"># 1. Clone the primary open-source ASTRIV repository</span>',
-      '<div><span class="text-brand-cyan">$</span> git clone https://github.com/solohackerzorg/astriv.git</div>',
-      '<div><span class="text-brand-cyan">$</span> cd astriv</div>',
-      '<div class="text-slate-600 pt-2"># 2. Install dependencies & runtime bindings</div>',
-      '<div><span class="text-brand-cyan">$</span> npm install</div>',
-      '<div class="text-slate-600 pt-2"># 3. Configure local environment variables</div>',
-      '<div><span class="text-brand-cyan">$</span> cp .env.example .env</div>',
-      '<div class="text-slate-600 pt-2"># 4. Migrate database schemas and launch local orchestration server</div>',
-      '<div><span class="text-brand-cyan">$</span> npm run db:migrate</div>',
-      '<div><span class="text-brand-cyan">$</span> npm run dev</div>',
-      '<div class="text-emerald-400 pt-2 font-medium">✓ ASTRIV Core active at http://localhost:3000</div>',
-      '<div class="text-emerald-400">✓ SQLite edge sync worker initialized</div>'
-    ].join('\n');
-
-    const nodeCode = [
-      '<span class="text-slate-600">// Client SDK: Connecting to Gradentia AI & School Suite APIs</span>',
-      '<div><span class="text-purple-400">import</span> { AstrivClient } <span class="text-purple-400">from</span> <span class="text-emerald-400">"@astriv/core-sdk"</span>;</div>',
-      '<div class="pt-2"><span class="text-purple-400">const</span> client = <span class="text-blue-400">new</span> AstrivClient({</div>',
-      '<div class="pl-4">endpoint: <span class="text-emerald-400">"https://astriv.co/api/v1"</span>,</div>',
-      '<div class="pl-4">apiKey: process.env.ASTRIV_API_KEY</div>',
-      '<div>});</div>',
-      '<div class="pt-2"><span class="text-slate-600">// Query Gradentia Roadmap generator</span></div>',
-      '<div><span class="text-purple-400">const</span> roadmap = <span class="text-purple-400">await</span> client.gradentia.generateCurriculum({</div>',
-      '<div class="pl-4">studentId: <span class="text-emerald-400">"STU-9821"</span>,</div>',
-      '<div class="pl-4">careerTarget: <span class="text-emerald-400">"Systems Software Engineering"</span></div>',
-      '<div>});</div>',
-      '<div class="text-emerald-400 pt-2 font-medium">// Response validated against JSON Schema via Claude API</div>'
-    ].join('\n');
-
-    function setCliSnippet(type) {
-      activeSnippetType = type;
-      const content = document.getElementById('terminal-content');
-      const btnClone = document.getElementById('btn-cli-clone');
-      const btnNode = document.getElementById('btn-cli-node');
-
-      if (type === 'clone') {
-        content.innerHTML = cloneCode;
-        btnClone.className = "px-3.5 py-1.5 rounded-lg border border-slate-700 bg-slate-800 text-xs font-code text-white";
-        btnNode.className = "px-3.5 py-1.5 rounded-lg border border-slate-800 bg-slate-900 text-xs font-code text-slate-400 hover:text-white";
-      } else {
-        content.innerHTML = nodeCode;
-        btnNode.className = "px-3.5 py-1.5 rounded-lg border border-slate-700 bg-slate-800 text-xs font-code text-white";
-        btnClone.className = "px-3.5 py-1.5 rounded-lg border border-slate-800 bg-slate-900 text-xs font-code text-slate-400 hover:text-white";
-      }
-    }
-
-    // Copy to clipboard helper
-    function copySnippet() {
-      const copyLabel = document.getElementById('copy-label');
-      let textToCopy = '';
-      if (activeSnippetType === 'clone') {
-        textToCopy = 'git clone https://github.com/solohackerzorg/astriv.git\ncd astriv\nnpm install\ncp .env.example .env\nnpm run db:migrate\nnpm run dev';
-      } else {
-        textToCopy = 'import { AstrivClient } from "@astriv/core-sdk";\nconst client = new AstrivClient({ endpoint: "https://astriv.co/api/v1", apiKey: process.env.ASTRIV_API_KEY });\nconst roadmap = await client.gradentia.generateCurriculum({ studentId: "STU-9821", careerTarget: "Systems Software Engineering" });';
-      }
-
-      // Safe clipboard execution for iframe sandbox support
-      const textarea = document.createElement('textarea');
-      textarea.value = textToCopy;
-      textarea.style.position = 'fixed';
-      textarea.style.opacity = '0';
-      document.body.appendChild(textarea);
-      textarea.select();
-      try {
-        document.execCommand('copy');
-        copyLabel.textContent = 'Copied to Clipboard!';
-        setTimeout(() => {
-          copyLabel.textContent = 'Copy Snippet';
-        }, 2200);
-      } catch (err) {
-        copyLabel.textContent = 'Press Ctrl+C to copy';
-      }
-      document.body.removeChild(textarea);
-    }
-  </script>
+<script>
+"use strict";
+const buttons = document.querySelectorAll("[data-filter]");
+const cards = document.querySelectorAll("#cards .card");
+buttons.forEach((button) => {
+  button.addEventListener("click", () => {
+    buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
+    const wanted = button.dataset.filter;
+    cards.forEach((card) => {
+      card.hidden = wanted !== "all" && card.dataset.group !== wanted;
+    });
+  });
+});
+</script>
 </body>
 </html>
