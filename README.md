@@ -12,23 +12,23 @@ It is not a single application, and it is not a school with a software subscript
 
 ## What this repository contains
 
-This repository holds the public ecosystem overview site, a single self-contained `index.html` that presents the ASTRIV pillars, system architecture direction and roadmap. The wider ASTRIV work, including the school, institutional software and agency practice, is developed across separate projects and repositories. Open source pieces are published as they become ready to study, adapt and build on.
+This repository holds the public ecosystem overview site, a single self-contained `index.html` that presents the ASTRIV pillars, system architecture direction and roadmap. The wider ASTRIV work, including the school, institutional software and agency practice, is developed across separate projects and repositories. This repository is proprietary (see [LICENSE](LICENSE)); related public projects are linked below under their own terms.
 
 ## The ecosystem
 
-**ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project based learning, STEAM, coding, character and leadership.
+**ASTRIV School System** is where the foundation is built. It is a Montessori and primary school in Islamabad centred on reading, project-based learning, STEAM, coding, character and leadership.
 
 **Gradentia AI** follows the student when the questions become harder. It is being built to help students, parents and schools understand strengths, explore suitable careers and turn confusion into a practical learning roadmap based on evidence rather than pressure.
 
 **Vision Forge** supports the learning itself through adaptive pathways, skill trees and parent visibility, because students do not all learn at the same speed, in the same order, or for the same reason.
 
-**Institutional software** serves the schools working behind the scenes, supporting offline first school management, double entry fee ledgers, automated date sheets and print ready academic documents, so a school's records, fees and examinations are not trapped in fragile manual systems or held hostage by an unreliable internet connection.
+**Institutional software** serves the schools working behind the scenes, supporting offline-first school management, double-entry fee ledgers, automated date sheets and print-ready academic documents, so a school's records, fees and examinations are not trapped in fragile manual systems or held hostage by an unreliable internet connection.
 
 **Knowledge Nexus** is the digital media and automation division. **NextEdge** is the publishing arm for technology, education and ideas. Community and careers work supports training, internships, community learning and certificate verification, connecting people to the next step instead of leaving them with a certificate and no direction.
 
 ASTRIV also operates as an agency across artificial intelligence and machine learning, web development, cloud and infrastructure, cybersecurity audits, marketing and growth, consulting and strategy, and business registration. The agency keeps ASTRIV close to the market it is preparing students for. We do not study the gap from a distance. We work on both sides of it.
 
-## Related open source
+## Related public projects
 
 - [CertVerify](https://github.com/solohackerzorg/certverify): certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification. Live demo at https://solohackerzorg.github.io/certverify/
 - [ScamCheck Pakistan](https://github.com/solohackerzorg/scamcheck-pakistan): free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English.
@@ -68,9 +68,11 @@ ASTRIV was founded by Muhammad Naseer, Founder and Chairperson, and is based in 
 
 ASTRIV is a project in continuity and learning. It is not finished, and anyone building honestly in education should be suspicious of the word finished. Students change. Technology changes. Markets change. We keep learning, we keep correcting, and we keep making the bridge stronger.
 
-## Contributing
+## Feedback and licence
 
-Issues and pull requests that improve accuracy, accessibility, performance or clarity of the overview site are welcome. Please keep claims honest and verifiable, and describe the change and how you tested it.
+Corrections that improve accuracy, accessibility, performance or clarity of the overview site are welcome as GitHub issues. Please keep claims honest and verifiable.
+
+This repository is proprietary and all rights are reserved. Viewing it on GitHub for evaluation is permitted; copying, modifying or reusing its contents requires prior written permission. See [LICENSE](LICENSE) for the full terms.
 
 ## Founder
 

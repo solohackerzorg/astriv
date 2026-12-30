@@ -108,15 +108,17 @@ section{padding:44px 0}
 h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px}
 .sub{color:var(--muted);max-width:760px}
 .filter{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
-.filter button{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;cursor:pointer}
+.filter button{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:10px 18px;min-height:44px;font-weight:700;cursor:pointer}
+.skip{position:absolute;left:-9999px;top:0;background:var(--teal);color:#04241f;padding:10px 18px;font-weight:700;z-index:10}.skip:focus{left:12px;top:12px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .filter button[aria-pressed="true"]{background:var(--teal);color:#04241f;border-color:var(--teal)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:18px}
 .card{background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:var(--radius);padding:24px}
 .card h3{margin:.1em 0 .45em;font-size:1.2rem}
 .card p{color:var(--muted);margin:.4em 0}
 .tag{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
 .card a{font-weight:700;text-decoration:none}
-.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-top:22px}
+.journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px;margin-top:22px}
 .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .step b{color:var(--teal)}
 .step p{color:var(--muted);margin:.35em 0 0}
@@ -127,9 +129,10 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">A</span>ASTRIV</a>
+    <a class="brand" href="#main"><span class="mark" aria-hidden="true">A</span>ASTRIV</a>
     <nav aria-label="Sections">
       <a href="#ecosystem">Ecosystem</a>
       <a href="#journey">The journey</a>
@@ -140,7 +143,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </div>
 </header>
 
-<main id="top" class="wrap">
+<main id="main" class="wrap" tabindex="-1">
   <div class="hero">
     <p class="eyebrow">Academy of Science, Technology &amp; Research for Innovative Vision</p>
     <h1>Bridging Minds,<br>Building Futures.</h1>
@@ -167,17 +170,18 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
       <button type="button" data-filter="build" aria-pressed="false">Build</button>
       <button type="button" data-filter="connect" aria-pressed="false">Connect</button>
     </div>
+    <p class="sr-only" role="status" id="filter-status">Showing all ecosystem arms.</p>
     <div class="grid" id="cards">
       <article class="card" data-group="learn">
         <p class="tag">Foundation</p>
         <h3>ASTRIV School System</h3>
-        <p>A Montessori and primary school in Islamabad centred on reading, project based learning,
+        <p>A Montessori and primary school in Islamabad centred on reading, project-based learning,
         STEAM, coding, character and leadership.</p>
         <p><a href="https://school.astriv.co/">school.astriv.co</a></p>
       </article>
       <article class="card" data-group="learn">
         <p class="tag">Guidance</p>
-        <h3>Gradentia</h3>
+        <h3>Gradentia AI</h3>
         <p>Being built to help students, parents and schools understand strengths, explore suitable
         careers and turn confusion into a practical learning roadmap based on evidence rather than pressure.</p>
         <p><a href="https://gradentia.astriv.co/">gradentia.astriv.co</a></p>
@@ -192,7 +196,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
         <p class="tag">Institutions</p>
         <h3>Institutional software</h3>
         <p>Serves schools working behind the scenes: school management, fee records, date sheets and
-        print ready academic documents, so records, fees and examinations are not trapped in fragile
+        print-ready academic documents, so records, fees and examinations are not trapped in fragile
         manual systems.</p>
       </article>
       <article class="card" data-group="connect">
@@ -231,11 +235,11 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
   </section>
 
   <section id="open-source" aria-labelledby="os-h">
-    <h2 id="os-h">Open source, honestly labelled</h2>
+    <h2 id="os-h">Public overview, honestly labelled</h2>
     <p class="sub">This repository holds the public ecosystem overview site: a single self-contained
     page with no build step and no dependencies. The wider ASTRIV work is developed across separate
-    projects and repositories, and open source pieces are published as they become ready to study,
-    adapt and build on.</p>
+    projects and repositories. This repository is proprietary, all rights reserved; the related
+    public projects below are shared under their own terms.</p>
     <div class="grid">
       <article class="card">
         <p class="tag">Certificates</p>
@@ -244,6 +248,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
         signed token approach used in ASTRIV certificate verification.</p>
         <p><a href="https://github.com/solohackerzorg/certverify">Repository</a> &middot;
         <a href="https://solohackerzorg.github.io/certverify/">Live demo</a></p>
+      </article>
+      <article class="card">
+        <p class="tag">Safety</p>
+        <h3>ScamCheck Pakistan</h3>
+        <p>A free scam message checker for suspicious WhatsApp messages, job posts and internship
+        offers in Pakistan, explained in plain English.</p>
+        <p><a href="https://github.com/solohackerzorg/scamcheck-pakistan">Repository</a></p>
       </article>
       <article class="card">
         <p class="tag">This page</p>
@@ -285,9 +296,13 @@ buttons.forEach((button) => {
   button.addEventListener("click", () => {
     buttons.forEach((b) => b.setAttribute("aria-pressed", String(b === button)));
     const wanted = button.dataset.filter;
+    let visible = 0;
     cards.forEach((card) => {
       card.hidden = wanted !== "all" && card.dataset.group !== wanted;
+      if (!card.hidden) visible += 1;
     });
+    document.getElementById("filter-status").textContent =
+      "Showing " + visible + " of " + cards.length + " ecosystem arms.";
   });
 });
 </script>
