@@ -12,7 +12,7 @@ It is not a single application, and it is not a school with a software subscript
 
 ## What this repository contains
 
-This repository holds the public ecosystem overview site, a single self-contained `index.html` that presents the ASTRIV pillars, system architecture direction and roadmap. The wider ASTRIV work, including the school, institutional software and agency practice, is developed across separate projects and repositories. This repository is proprietary (see [LICENSE](LICENSE)); related public projects are linked below under their own terms.
+This repository holds the public ecosystem overview site, a single self-contained `index.html` that presents the ASTRIV ecosystem arms, the student journey, the agency practice and answers to common questions about ASTRIV. The wider ASTRIV work, including the school, institutional software and agency practice, is developed across separate projects and repositories. This repository is proprietary (see [LICENSE](LICENSE)); related public projects are linked below under their own terms.
 
 ## The ecosystem
 
@@ -30,12 +30,18 @@ ASTRIV also operates as an agency across artificial intelligence and machine lea
 
 ## Related public projects
 
-- [CertVerify](https://github.com/solohackerzorg/certverify): certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification. Live demo at https://solohackerzorg.github.io/certverify/
-- [ScamCheck Pakistan](https://github.com/solohackerzorg/scamcheck-pakistan): free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English.
+- [NetDoctor 3.1.0](https://github.com/solohackerzorg/netdoctor): DNS, email authentication and website security diagnostics with shareable domain report links. Live demo at https://solohackerzorg.github.io/netdoctor/
+- [JOSE Lab 3.3.0](https://github.com/solohackerzorg/jose-lab): inspect and verify JWT, JWK, JWKS and JWE tokens, including Ed25519 keys. Live demo at https://solohackerzorg.github.io/jose-lab/
+- [PR Tracker 1.2.0](https://github.com/solohackerzorg/pr-tracker): track pull requests across GitHub repositories, with CSV and Markdown report exports. Live demo at https://solohackerzorg.github.io/pr-tracker/
+- [OrphanDNS 2.1.0](https://github.com/solohackerzorg/orphandns): checks DNS records for dangling entries that point at services someone else could claim. Live demo at https://solohackerzorg.github.io/orphandns/
+- [LeakLynx 2.1.0](https://github.com/solohackerzorg/leaklynx): scans code and files for leaked secrets and credentials across 39 checks. Live demo at https://solohackerzorg.github.io/leaklynx/
+- [CertVerify 1.3.0](https://github.com/solohackerzorg/certverify): certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification. Live demo at https://solohackerzorg.github.io/certverify/
+- [ScamCheck Pakistan 0.7.0](https://github.com/solohackerzorg/scamcheck-pakistan): free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English, with a redacted share report. Live demo at https://solohackerzorg.github.io/scamcheck-pakistan/
+- [COMSATS Lost & Found](https://github.com/solohackerzorg/comsats-lost-and-found): lost and found board for COMSATS students, with multi-word search. Live demo at https://solohackerzorg.github.io/comsats-lost-and-found/
 
 ## Run the overview site locally
 
-No build step and no dependencies. Serve the folder with any static file server:
+No build step and no dependencies. For evaluation, serve the folder with any static file server:
 
 ```bash
 git clone https://github.com/solohackerzorg/astriv.git
