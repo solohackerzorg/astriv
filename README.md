@@ -39,7 +39,7 @@ ASTRIV also operates as an agency across artificial intelligence and machine lea
 - [ScamCheck Pakistan 0.8.0](https://github.com/solohackerzorg/scamcheck-pakistan): free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English, with a redacted share report. Live demo at https://solohackerzorg.github.io/scamcheck-pakistan/
 - [COMSATS Lost & Found](https://github.com/solohackerzorg/comsats-lost-and-found): lost and found board for COMSATS students, with multi-word search and an admin-only claims register CSV export. Live demo at https://solohackerzorg.github.io/comsats-lost-and-found/
 - [Disclosure Kit](https://github.com/solohackerzorg/disclosure-kit): local-first workspace for security disclosure reports, with 20 templates, CVSS 3.1 and 4.0 scoring, a redaction gate, and exports for Bugcrowd, HackerOne, NASA VDP and MSRC. Live demo at https://solohackerzorg.github.io/disclosure-kit/
-- [JOSE Guard 1.0.0](https://github.com/solohackerzorg/jose-guard): guards JWT handling in code, with a VS Code extension for hover JWT decoding, a CLI, a GitHub Action and an MCP server.
+- [JOSE Guard 1.1.0](https://github.com/solohackerzorg/jose-guard): guards JWT handling in code, with a VS Code extension for hover JWT decoding, a CLI with SARIF output, a GitHub Action and an MCP server. GitHub package: https://github.com/solohackerzorg/jose-guard/pkgs/npm/jose-guard
 
 ## Run the overview site locally
 
