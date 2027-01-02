@@ -60,7 +60,7 @@
       "name": "What is ASTRIV?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ASTRIV, the Academy of Science, Technology &amp; Research for Innovative Vision, is an education and technology ecosystem and agency based in Islamabad, Pakistan. It bridges students and companies, connecting the whole journey from a child's first classroom to a student's career decision."
+        "text": "ASTRIV, the Academy of Science, Technology & Research for Innovative Vision, is an education and technology ecosystem and agency based in Islamabad, Pakistan. It bridges students and companies, connecting the whole journey from a child's first classroom to a student's career decision."
       }
     },
     {
@@ -101,7 +101,7 @@ header{position:sticky;top:0;background:rgba(7,24,43,.92);backdrop-filter:blur(8
 .brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.14em;color:var(--text);text-decoration:none}
 .mark{width:40px;height:40px;border-radius:10px;background:var(--panel2);display:grid;place-items:center;color:var(--teal);font-size:22px;font-weight:900}
 .nav nav{margin-left:auto;display:flex;gap:18px;flex-wrap:wrap}
-.nav nav a{color:var(--muted);text-decoration:none;font-weight:600}
+.nav nav a{color:var(--muted);text-decoration:none;font-weight:600;display:inline-block;padding:10px 2px}
 .nav nav a:hover{color:var(--text)}
 .hero{padding:84px 0 56px}
 .eyebrow{color:var(--teal);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:.8rem}
@@ -124,7 +124,7 @@ h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:0 0 10px}
 .card h3{margin:.1em 0 .45em;font-size:1.2rem}
 .card p{color:var(--muted);margin:.4em 0}
 .tag{color:var(--teal);font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-.card a{font-weight:700;text-decoration:none}
+.card a{font-weight:700;text-decoration:none;display:inline-block;padding:10px 2px}
 .journey{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:14px;margin-top:22px}
 .step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
 .step b{color:var(--teal)}
@@ -250,59 +250,72 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
     <div class="grid">
       <article class="card">
         <p class="tag">Security</p>
-        <h3>NetDoctor 3.1.0</h3>
+        <h3>NetDoctor 3.2.0</h3>
         <p>DNS, email authentication and website security diagnostics, including SPF, DMARC, DKIM, TLS and redirect checks, with shareable domain report links.</p>
-        <p><a href="https://github.com/solohackerzorg/netdoctor" aria-label="NetDoctor 3.1.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/netdoctor/" aria-label="NetDoctor 3.1.0 live demo">Live demo</a></p>
+        <p><a href="https://github.com/solohackerzorg/netdoctor" aria-label="NetDoctor 3.2.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/netdoctor/" aria-label="NetDoctor 3.2.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Security</p>
-        <h3>JOSE Lab 3.3.0</h3>
-        <p>Inspect and verify JWT, JWK, JWKS and JWE tokens, including Ed25519 keys, with fail-closed checks for malformed or mismatched key material.</p>
-        <p><a href="https://github.com/solohackerzorg/jose-lab" aria-label="JOSE Lab 3.3.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/jose-lab/" aria-label="JOSE Lab 3.3.0 live demo">Live demo</a></p>
+        <h3>JOSE Lab 3.4.0</h3>
+        <p>Inspect and verify JWT, JWK, JWKS and JWE tokens, including Ed25519 keys. Verify a token against a JWKS by kid, fail-closed, with checks for malformed or mismatched key material.</p>
+        <p><a href="https://github.com/solohackerzorg/jose-lab" aria-label="JOSE Lab 3.4.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/jose-lab/" aria-label="JOSE Lab 3.4.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Developer tools</p>
-        <h3>PR Tracker 1.2.0</h3>
-        <p>Track pull requests across GitHub repositories and export reports as CSV or Markdown.</p>
-        <p><a href="https://github.com/solohackerzorg/pr-tracker" aria-label="PR Tracker 1.2.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/pr-tracker/" aria-label="PR Tracker 1.2.0 live demo">Live demo</a></p>
+        <h3>PR Tracker 1.3.0</h3>
+        <p>Track pull requests across GitHub repositories, with a repeatable <code>--repo</code> filter, and export reports as CSV or Markdown.</p>
+        <p><a href="https://github.com/solohackerzorg/pr-tracker" aria-label="PR Tracker 1.3.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/pr-tracker/" aria-label="PR Tracker 1.3.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Security</p>
-        <h3>OrphanDNS 2.1.0</h3>
+        <h3>OrphanDNS 2.2.0</h3>
         <p>Checks DNS records for dangling entries that point at services someone else could claim.</p>
-        <p><a href="https://github.com/solohackerzorg/orphandns" aria-label="OrphanDNS 2.1.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/orphandns/" aria-label="OrphanDNS 2.1.0 live demo">Live demo</a></p>
+        <p><a href="https://github.com/solohackerzorg/orphandns" aria-label="OrphanDNS 2.2.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/orphandns/" aria-label="OrphanDNS 2.2.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Security</p>
-        <h3>LeakLynx 2.1.0</h3>
-        <p>Scans code and files for leaked secrets and credentials across 39 checks.</p>
-        <p><a href="https://github.com/solohackerzorg/leaklynx" aria-label="LeakLynx 2.1.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/leaklynx/" aria-label="LeakLynx 2.1.0 live demo">Live demo</a></p>
+        <h3>LeakLynx 2.2.0</h3>
+        <p>Scans code and files for leaked secrets and credentials across 43 checks.</p>
+        <p><a href="https://github.com/solohackerzorg/leaklynx" aria-label="LeakLynx 2.2.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/leaklynx/" aria-label="LeakLynx 2.2.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Certificates</p>
-        <h3>CertVerify 1.3.0</h3>
+        <h3>CertVerify 1.4.0</h3>
         <p>Certificate issuing and verification with signed tokens and QR codes, following the same signed token approach used in ASTRIV certificate verification.</p>
-        <p><a href="https://github.com/solohackerzorg/certverify" aria-label="CertVerify 1.3.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/certverify/" aria-label="CertVerify 1.3.0 live demo">Live demo</a></p>
+        <p><a href="https://github.com/solohackerzorg/certverify" aria-label="CertVerify 1.4.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/certverify/" aria-label="CertVerify 1.4.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Safety</p>
-        <h3>ScamCheck Pakistan 0.7.0</h3>
+        <h3>ScamCheck Pakistan 0.8.0</h3>
         <p>A free scam message checker for suspicious WhatsApp messages, job posts and internship offers in Pakistan, explained in plain English, with a redacted share report that strips codes and personal numbers.</p>
-        <p><a href="https://github.com/solohackerzorg/scamcheck-pakistan" aria-label="ScamCheck Pakistan 0.7.0 repository on GitHub">Repository</a> &middot;
-        <a href="https://solohackerzorg.github.io/scamcheck-pakistan/" aria-label="ScamCheck Pakistan 0.7.0 live demo">Live demo</a></p>
+        <p><a href="https://github.com/solohackerzorg/scamcheck-pakistan" aria-label="ScamCheck Pakistan 0.8.0 repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/scamcheck-pakistan/" aria-label="ScamCheck Pakistan 0.8.0 live demo">Live demo</a></p>
       </article>
       <article class="card">
         <p class="tag">Campus</p>
         <h3>COMSATS Lost &amp; Found</h3>
-        <p>A lost and found board for COMSATS students, with multi-word search so an item can be found by describing it in plain words.</p>
+        <p>A lost and found board for COMSATS students, with multi-word search so an item can be found by describing it in plain words, and an admin-only claims register CSV export.</p>
         <p><a href="https://github.com/solohackerzorg/comsats-lost-and-found" aria-label="COMSATS Lost & Found repository on GitHub">Repository</a> &middot;
         <a href="https://solohackerzorg.github.io/comsats-lost-and-found/" aria-label="COMSATS Lost & Found live demo">Live demo</a></p>
+      </article>
+      <article class="card">
+        <p class="tag">Security</p>
+        <h3>Disclosure Kit</h3>
+        <p>A local-first workspace for security disclosure reports, with 20 templates, CVSS 3.1 and 4.0 scoring, a redaction gate, and exports for Bugcrowd, HackerOne, NASA VDP and MSRC.</p>
+        <p><a href="https://github.com/solohackerzorg/disclosure-kit" aria-label="Disclosure Kit repository on GitHub">Repository</a> &middot;
+        <a href="https://solohackerzorg.github.io/disclosure-kit/" aria-label="Disclosure Kit live demo">Live demo</a></p>
+      </article>
+      <article class="card">
+        <p class="tag">Security</p>
+        <h3>JOSE Guard 1.0.0</h3>
+        <p>Guards JWT handling in code, with a VS Code extension for hover JWT decoding, a CLI, a GitHub Action and an MCP server.</p>
+        <p><a href="https://github.com/solohackerzorg/jose-guard" aria-label="JOSE Guard 1.0.0 repository on GitHub">Repository</a></p>
       </article>
       <article class="card">
         <p class="tag">This page</p>
